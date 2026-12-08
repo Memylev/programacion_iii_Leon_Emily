@@ -18,3 +18,5 @@ for (const distancia of lecturasRadar) {
 }
 
 console.log(`Total de objetivos válidos: ${objetivosValidos}`);
+console.log(`Total de objetivos alcance: ${objetivosEnAlcance}`);
+console.log(`Total de lecturas invalidas: ${lecturasInvalidas}`);

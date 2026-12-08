@@ -17,3 +17,19 @@ if (nivelAmenaza < 100) {
 }
 
 console.log(` Nivel de amenaza: ${nivelAmenaza}, Clasificacion ${clasificacion}`);
+
+const energia: number = 7000;
+const consumoVuelo: number = 3000;
+const reservaEnergia: number = 1000;
+
+const estadovuelo: string = energia - consumoVuelo >= reservaEnergia
+    ? "Vuelo seguro"
+    : "Alerta de energia"
+console.log(` Estado de vuelo : ${estadovuelo}`);
+
+const produccionSensor: number | null = null;
+const produccionEmergencia: number = 1500;
+
+const produccionEstimada: number = produccionSensor ?? produccionEmergencia;
+console.log(` Produccion estimada: ${produccionEstimada}`);
+
