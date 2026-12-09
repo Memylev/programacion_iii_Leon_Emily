@@ -62,3 +62,9 @@ class AfroditaA extends RobotGuerrero {
         return 1000;
     }
 }
+
+
+const mazinger = new MazingerZ(15000);
+const afrodita = new AfroditaA(8000);
+console.log(mazinger.atacar());
+console.log(afrodita.atacar());
